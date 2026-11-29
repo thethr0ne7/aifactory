@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "repository": "https://github.com/freestylefly/awesome-gpt-image-2",
+    "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+    "catalogBlob": "fc564fe211b808aef10fcf2a69a9e93a96588dbb",
+    "licenseBlob": "5470a1c5d15a236acdd32d4fa1c489b3bd1b160d",
+    "license": "MIT",
+    "observedAt": "2026-11-29",
+    "templates": 22,
+    "categories": 13
+  },
+  "decision": "REGISTER_CONTROLLED_LOCAL_ADAPTER_AND_PINNED_METADATA",
+  "trust": "data-only; no external execution",
+  "review": {
+    "skillTextInspected": true,
+    "catalogEnglishGuidanceInspected": true,
+    "licenseInspected": true,
+    "thirdPartyRightsNotGuaranteed": true,
+    "externalCodeAudited": false,
+    "installerExecuted": false,
+    "hostExecutionVerified": false,
+    "mediaImported": false
+  },
+  "scope": {
+    "localSkill": "skills/visual-prompt-engine/SKILL.md",
+    "catalog": "skills/visual-prompt-engine/references/catalog.json",
+    "runtime": "runtime/visual-prompt-engine.mjs",
+    "evaluation": "evals/runtime/visual-prompt-engine.test.mjs",
+    "routePolicy": "selective-image-prompt-design-only"
+  },
+  "promotionGate": {
+    "status": "DRAFT_REVIEW_REQUIRED",
+    "required": [
+      "Run repository validation and Node tests",
+      "Compare prompts against baseline with real rendered samples",
+      "Verify rights for any reused third-party assets",
+      "Approve and merge PR; separately verify live host routing"
+    ]
+  }
+}
